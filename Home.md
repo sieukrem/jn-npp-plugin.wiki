@@ -11,6 +11,6 @@ jN (JavaScript for Notepad++) allows you to extend Notepad++ by using JavaScript
   1. You can catch [context menu](Working-with-context-menu) request and create your own
 
 
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=3r3Bq_ceEQA' target='_blank'><img src='http://img.youtube.com/vi/3r3Bq_ceEQA/0.jpg' width='780' height=400 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=3r3Bq_ceEQA' target='_blank'><img src='http://img.youtube.com/vi/3r3Bq_ceEQA/0.jpg'/></a>
 
 **[Download](Downloads)** newest version of jN and begin with extending of your favorite Editor today!

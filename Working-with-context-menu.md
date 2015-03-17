@@ -42,6 +42,6 @@ Following steps are necessary:
 })()
 ```
 
-Use snippet above to realize context menus in your own plugins. Take a look into [API](http://jn-npp-plugin.googlecode.com/svn/wiki/API/api.xml) for more.
+Use snippet above to realize context menus in your own plugins. Take a look into [API](api/api.xml) for more.
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=OmJVkP_qWw8' target='_blank'><img src='http://img.youtube.com/vi/OmJVkP_qWw8/0.jpg' width='820' height=500 /></a>

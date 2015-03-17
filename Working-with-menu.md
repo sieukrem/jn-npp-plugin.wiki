@@ -4,7 +4,7 @@ For better user experience we can enable and disable them depending on some stat
 
 
 ## Video ##
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=3r3Bq_ceEQA' target='_blank'><img src='http://img.youtube.com/vi/3r3Bq_ceEQA/0.jpg' width='780' height=400 /></a>
+<a href='http://www.youtube.com/watch?feature=player_embedded&v=3r3Bq_ceEQA' target='_blank'><img src='http://img.youtube.com/vi/3r3Bq_ceEQA/0.jpg'/></a>
 
 ## Creating a submenu ##
 ```

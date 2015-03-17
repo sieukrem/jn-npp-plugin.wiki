@@ -1,6 +1,6 @@
 jN (JavaScript for Notepad++) allows you to extend Notepad++ by using JavaScript.
 
-  1. You can [create new menu](WorkingWithMenu.md) elements which execute JavaScript
+  1. You can [create new menu](Working-with-menu) elements which execute JavaScript
   1. You can use a lot of ActiveX components available on your PC
   1. You can add [shortcuts](WorkingWithMenu.md#combine-menu-entry-with-shortcut) executing JavaScript
   1. You can create Html based dialogs and docking windows

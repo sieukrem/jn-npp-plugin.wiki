@@ -1,4 +1,3 @@
-# Calling of Win32 API functions #
 jN provides very powerful API working with Notepad++ and its views. But some times it is necessary to use Win32 API directly to get more inside or outside of Notepad++.
 
 
@@ -74,4 +73,8 @@ After this is done User32 object has definition of MessageBoxW method expecting 
 User32.MessageBoxW(0, "My Message", "My Title", 0);
 ```
 ## Some thoughts about memory usage and GC ##
-TODO
+Your have be aware that buffer allocated to be used by native code, should be accessible via javascript as long as your native functions can use it. The javascript Garbage Collector will try to release buffers memory if it is not referenced by javascript it self.
+
+The MessageBox example above is not dangerous. This call is blocking. The garbage collector hopefully does nothing at this time.
+
+TODo

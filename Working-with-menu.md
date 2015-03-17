@@ -33,7 +33,7 @@ var myCmd = myMenu.addItem({
 
 In example above we add new menu entry "My command" with action code showing count of clicks we have done. We disable this menu entry if count of clicks exceeds 3.
 
-![](./MenuItem.png)
+![](images/MenuItem.png)
 
 ## Creating separator ##
 ```
@@ -41,7 +41,7 @@ myMenu.addSeparator();
 myMenu.addItem({text:"After separator"});
 ```
 
-![](./MenuSeparator.png)
+![](images/MenuSeparator.png)
 
 ## Combine menu entry with shortcut ##
 To improve user experience we can add shortcuts to our menu entries. It is possible to implement different action code for menu item and shortcut, but we combine them together. We do that by using the same configuration object _actionCfg_ by adding menu item and shortcut. The action code _cmd_ will be called during both shortcut and menu item click handling.
@@ -62,7 +62,7 @@ myMenu.addItem(actionCfg);
 addHotKey(actionCfg);
 ```
 
-![](./menushortcut.png)
+![](images/menushortcut.png)
 
 We use **\t** to stretch place between menu item name and shortcut.
 
@@ -79,4 +79,4 @@ cfg.oninitpopup = function(){
 ```
 
 Every time we open "My Menu" _disabled_ property of new item will toggle and it's name shows updated count value.
-![](./menuoninitpopup.png)
+![](images/menuoninitpopup.png)

@@ -1,5 +1,5 @@
 ## Download and Install 
-Download latest released file and unzip it into Notepad++ plugins directory.
+Download ![latest released file](../releases/latest) and unzip it into Notepad++ plugins directory.
 ![](images/install_directory.png)
 
 ## Write 'Hello world'

@@ -1,4 +1,3 @@
-# Calling of Win32 API functions #
 jN provides very powerful API working with Notepad++ and its views. But some times it is necessary to use Win32 API directly to get more inside or outside of Notepad++.
 
 

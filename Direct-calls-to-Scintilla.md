@@ -53,7 +53,7 @@ showAutoComplete = function(arr){ // Global scope
 showAutoComplete(["hello","world"])
 ```
 
-![](./scintilla_autocompletition_list_box.png)
+![](images/scintilla_autocompletition_list_box.png)
 
 Be aware it is only an example without taking care about sort order, escaping of separator and so on. Read the [documentation](http://www.scintilla.org/ScintillaDoc.html#Autocompletion) first :)
 

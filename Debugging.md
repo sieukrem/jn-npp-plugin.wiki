@@ -8,6 +8,6 @@ Today I know only two possibilities to debug scripts runing in Notepad++.
   * MS Visual Studio (powerful)
 
 # MS Visual Studio #
-Since MS Visual Studio 2013 the [express editions](http://www.microsoft.com/de-de/download/details.aspx?id=40787) also support this functionality.
+Since MS Visual Studio 2013 the [express editions](https://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx) also support this functionality.
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=3BwNSMRG8tU' target='_blank'><img src='http://img.youtube.com/vi/3BwNSMRG8tU/0.jpg' width='820' height=500 /></a>

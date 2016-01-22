@@ -14,4 +14,5 @@ alert("Hello world");
 `
 
 Now you can run this code snippet. Go in to main menu 'Run' and click 'Current View' (or press F5). You will see a messagebox with 'Hello world'. Click 'ok'.
+
 ![](images/hello_world.png)

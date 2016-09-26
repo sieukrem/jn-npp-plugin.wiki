@@ -103,3 +103,21 @@ try{
 	alert(e.message)
 }
 ```
+
+# Launch a program in command prompt#
+Following code opens a command prompt and then executes a command and shows its standard output.
+```
+var shell = new ActiveXObject("WScript.Shell");
+var cmd = shell.Exec("cmd /c dir c:\\");
+
+alert(cmd.StdOut.ReadAll());
+```
+[Exec method Api](https://msdn.microsoft.com/en-us/library/ateytk4a(v=vs.84).aspx)
+
+# Launch a program with user interface #
+Following code opens new instance of Windows Explorer with selected C: drive.
+```
+var shell = new ActiveXObject("WScript.Shell");
+shell.run('explorer /select,"c:"')
+```
+[Run method Api](https://msdn.microsoft.com/en-us/library/d5fk67ky(v=vs.84).aspx)

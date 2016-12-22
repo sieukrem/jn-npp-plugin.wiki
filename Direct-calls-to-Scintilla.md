@@ -80,3 +80,13 @@ var modified = sci.Call("SCI_GETMODIFY", 0, 0);
 alert("modified "+(modified != 0))
 ```
 Due to get collection of modified files one should iterate over all opened files of view, activate them temporarily and call "[SCI\_GETMODIFY](http://www.scintilla.org/ScintillaDoc.html#SCI_GETMODIFY)".
+
+## Scroll line with cursor into visible view ##
+Following code snippet scrolls view until the line with caret is visible
+```
+require("lib/scintilla.js") // do it only once 
+
+var sci = new Scintilla(currentView.handle);
+sci.Call("SCI_SCROLLCARET", 0, 0);
+```
+Documentation [SCI_SCROLLCARET](http://www.scintilla.org/ScintillaDoc.html#SCI_SCROLLCARET)

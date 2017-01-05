@@ -106,7 +106,7 @@ try{
 
 # Launch a program in command prompt#
 Following code opens a command prompt and then executes a command and shows its standard output.
-```
+```JavaScript
 var shell = new ActiveXObject("WScript.Shell");
 var cmd = shell.Exec("cmd /c dir c:\\");
 
@@ -116,7 +116,7 @@ alert(cmd.StdOut.ReadAll());
 
 # Launch a program with user interface #
 Following code opens new instance of Windows Explorer with selected C: drive.
-```
+```JavaScript
 var shell = new ActiveXObject("WScript.Shell");
 shell.run('explorer /select,"c:"')
 ```

@@ -9,7 +9,7 @@ Following steps are necessary:
   1. Add code disabling some menu items dependend on current context.
   1. Add own context menu handler.
 
-```
+```JavaScript
 (function(){
 	var ctxMenu = Editor.createContextMenu({oninitpopup:function(){
 		// disable item if nothing selected

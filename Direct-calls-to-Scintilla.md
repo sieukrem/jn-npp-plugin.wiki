@@ -9,7 +9,7 @@ Keep in mind that scintilla works with UTF-8 encoded strings and jN uses MultiBy
 ## Wrapper ##
 I have begun a simple wrapper around scintilla ([scintilla.js](../blob/master/deploy/[Notepad%2B%2B Directory]/plugins/jN/lib/Scintilla.js)). Today it contains collection of constants and one method **Call**. The constructor expects a handle of scintilla's window. In our case it is **handle** property of **view**.
 
-```
+```JavaScript
    var sci = new Scintilla(currentView.handle);
    var bytesOfDoc = sci.Call("SCI_GETLENGTH", 0, 0);
    alert(bytesOfDoc);
@@ -20,7 +20,7 @@ I have begun a simple wrapper around scintilla ([scintilla.js](../blob/master/de
 ## How to show autocompletition list box ##
 The next example shows how to prepare entries of autocompletition list and show them.
 
-```
+```JavaScript
 (function(){
 
 require("lib/scintilla.js")
@@ -59,7 +59,7 @@ Be aware it is only an example without taking care about sort order, escaping of
 
 ## Folding of foldable region ##
 Following code snippet shows how to fold a foldable region using javascript.
-```
+```JavaScript
 require("lib/Scintilla.js") // do it only once 
 var sci = new Scintilla(currentView.handle);
 
@@ -71,7 +71,7 @@ Learn more from [Scintilla documentation](http://www.scintilla.org/ScintillaDoc.
 
 ## Retrieve "Is Modified" flag of current file ##
 Following code snippet shows how to get information if current document in first view is modified.
-```
+```JavaScript
 require("lib/Scintilla.js") // do it only once 
 var sci = new Scintilla(firstView.handle);
 
@@ -83,7 +83,7 @@ Due to get collection of modified files one should iterate over all opened files
 
 ## Scroll line with cursor into visible view ##
 Following code snippet scrolls view until the line with caret is visible
-```
+```JavaScript
 require("lib/scintilla.js") // do it only once 
 
 var sci = new Scintilla(currentView.handle);

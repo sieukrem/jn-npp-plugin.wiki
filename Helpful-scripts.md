@@ -6,7 +6,7 @@ On this page I will collect short snippets I needed someday. Scintilla relevant 
 Because of API of Notepad++ do not provide a possibility to save file with certain name, we can try to implement a workaround.
 
 We use the fact that Save As dialog pop ups with activated file name text box. So we can paste our file name in this box and "press" enter. Drawback of this way is, you will see this dialog shortly and you have to care that file does not exist.
-```
+```JavaScript
 function SaveAs(newFileName){
     // go around the blocking FILE_SAVE
     System.setTimeout({millis:100,cmd:function(){
@@ -23,7 +23,7 @@ function SaveAs(newFileName){
 More information about [WScript.Shell](http://msdn.microsoft.com/en-us/library/8c6yea83%28v=vs.84%29.aspx)
 
 # How to use system "Browse for folder" dialog #
-```
+```JavaScript
 var shellApp = new ActiveXObject("shell.application");
 
 var folder = shellApp.BrowseForFolder(0,"Select my folder",0, "c:\\");
@@ -39,7 +39,7 @@ More information about [Shell.BrowseForFolder](http://msdn.microsoft.com/en-us/l
 
 # Read from file #
 In following snippet we use [ADODB.Stream](http://msdn.microsoft.com/en-us/library/windows/desktop/ms677486%28v=vs.85%29.aspx) ActiveX for reading from file. ADODB.Stream allows to use certain [character set](http://msdn.microsoft.com/en-us/library/windows/desktop/ms681424%28v=vs.85%29.aspx) (UTF-8, Windows-1252, ..) for reading files.
-```
+```JavaScript
 function readFile(path, charset) {
 	if (typeof(charset) == "undefined")
 		charset = "Windows-1252";
@@ -67,7 +67,7 @@ try{
 
 # Read registry keys using WMI #
 The next code using WMIs [StdRegProv](http://msdn.microsoft.com/en-us/library/aa393664%28v=vs.85%29.aspx) is very tricky, because javascript does not support out parameters and the call we use returns value over it. It was a good message for me, that there is a [way](http://msdn.microsoft.com/en-us/library/aa389296%28v=vs.85%29.aspx) to do it.
-```
+```JavaScript
 function readRegSubKeys(keyNum, subKeyName){
 	//Constructing InParameters Objects and Parsing OutParameters Objects
 	

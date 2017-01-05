@@ -9,9 +9,9 @@ With release [2.0.179.1](./../releases/tag/2.0.179.1) you can also unzip jN into
 ## Write 'Hello world'
 Nothing smplier than that. Open new tab in Notepad++ and put following code snippet.
 
-`
+```JavaScript
 alert("Hello world");
-`
+```
 
 Now you can run this code snippet. Go in to main menu 'Run' and click 'Current View' (or press F5). You will see a messagebox with 'Hello world'. Click 'ok'.
 

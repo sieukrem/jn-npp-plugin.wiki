@@ -5,7 +5,7 @@ jN provides very powerful API working with Notepad++ and its views. But some tim
 ## The simplest call ##
 We begin with the simplest call. It is [MessageBoxW](http://msdn.microsoft.com/en-us/library/windows/desktop/ms645505.aspx) defined in user32.dll
 
-```
+```JavaScript
 function MessageBox(caption, text){
   var lib = System.loadLibrary("user32.dll");
   var paramBuf = lib.alloc( 4 * 4);
@@ -19,14 +19,14 @@ function MessageBox(caption, text){
 }
 ```
 Now we can call our native MessageBox as follows
-```
+```JavaScript
 MessageBox("Title of Box", "My important message");
 ```
 What happened? First of all we load user32.dll into the address space of Notepad++. Then we allocate buffer for all parameters of function to be called. In our case MessageBox has 4 "Int32" parameters. We put parameter values into buffer. At the end we use call method of library instance to call MessageBoxW. It is unicode version of MessageBox. Call method retrieves address of MessageBoxW from user32.dll, places paramBuf on stack and then calls addressed function.
 
 ## Using of callback functions ##
 Some of Win32 API functions use callback function mechanism to provide informations to us. I think it makes some algorithms more performant and reduces memory consumption. Our next candidate is [EnumWindows](http://msdn.microsoft.com/en-us/library/windows/desktop/ms633497.aspx). This function enumerates all top-level windows and uses a callback function to provide HWND of next window to calling program.
-```
+```JavaScript
 function EnumWindows(){
   var EnumWindowsProcCfg = {
     handles:[],
@@ -59,17 +59,17 @@ It is not possible to get an address of an JavaScript function and use it like W
 Some time ago I begun a little javascript [wrapper](../blob/master/deploy/%5BNotepad%2B%2B%20Directory%5D/plugins/jN/lib/Library.js) around jN's Win32 API. It offers easy way to declare Win32 functions and collect them in own libraries (e.g. [User32.dll.js](../blob/master/deploy/%5BNotepad%2B%2B%20Directory%5D/plugins/jN/lib/User32.dll.js)).
 
 First of all we create new file for a dll where we define new global variable with a name of dll
-```
+```JavaScript
 require("lib/library.js"); // make library wrapper available
 
 User32 = new Library("User32.dll"); // either a path to dll or it's name in case of system dlls
 ```
 Now we can declare functions which that dll exports. For this purpose I go to documentation page of [function](http://msdn.microsoft.com/en-us/library/windows/desktop/ms645505%28v=vs.85%29.aspx) due to know count and types of parameters. Take care about unicode and ANSI names of a function (e.g. MessageBoxW and MessageBoxA). Prefer unicode one.
-```
+```JavaScript
 User32.Define("MessageBoxW", "HWND", "LPCTSTR", "LPCTSTR", "UINT");
 ```
 After this is done User32 object has definition of MessageBoxW method expecting 4 parameters. Following code shows how to use it
-```
+```JavaScript
 User32.MessageBoxW(0, "My Message", "My Title", 0);
 ```
 ## Some thoughts about memory usage and GC ##

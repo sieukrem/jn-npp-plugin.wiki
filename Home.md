@@ -4,7 +4,7 @@ jN (JavaScript for Notepad++) allows you to extend Notepad++ by using JavaScript
   1. You can use a lot of ActiveX components available on your PC
   1. You can add [shortcuts](Working-with-menu#combine-menu-entry-with-shortcut) executing JavaScript
   1. You can create Html based dialogs and docking windows
-  1. You can write JavaScript wrappers around [Win32 API](Calls-to-Win32)
+  1. You can write JavaScript wrappers around [Win32 API](Calling-of-Win32-API-functions)
   1. Since version 2.0.116 you can [debug](Debugging) your automating scripts
   1. Selection [highlighting](Smart-highlighter) and navigation bar
   1. Integrated Zen Coding v0.7

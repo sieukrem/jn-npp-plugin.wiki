@@ -90,3 +90,15 @@ var sci = new Scintilla(currentView.handle);
 sci.Call("SCI_SCROLLCARET", 0, 0);
 ```
 Documentation [SCI_SCROLLCARET](http://www.scintilla.org/ScintillaDoc.html#SCI_SCROLLCARET)
+
+## Change font rendering technology ##
+Following code snippet switches the font rendering technology of the current view. The change happens between two alerts. I can recognize the difference between them and I like the default one :).
+```JavaScript
+require("lib/scintilla.js") // do it only once 
+
+var sci = new Scintilla(currentView.handle);
+alert("Previous redering technology " + sci.Call("SCI_GETTECHNOLOGY", 0, 0));
+sci.Call("SCI_SETTECHNOLOGY", Scintilla.prototype.Const.SC_TECHNOLOGY_DIRECTWRITE, 0);
+alert("New redering technology " + sci.Call("SCI_GETTECHNOLOGY", 0, 0));
+```
+Documentation [SCI_SETTECHNOLOGY](http://www.scintilla.org/ScintillaDoc.html#SCI_SETTECHNOLOGY)

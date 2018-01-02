@@ -121,3 +121,17 @@ var shell = new ActiveXObject("WScript.Shell");
 shell.run('explorer /select,"c:"')
 ```
 [Run method Api](https://msdn.microsoft.com/en-us/library/d5fk67ky(v=vs.84).aspx)
+
+# Change the text of statusbar
+Since 2.2.185.1 Release you can use "lib/Window.js" in your scripts to find a child window of Notepad++, to get or set its text. 
+
+Following code snippet finds the statusbar of Notepad++ schows the current text of it and then replaces it with "my text". By switching to another file the text will be adapted by Notepad++.
+
+```JavaScript
+require("lib/Window.js");
+
+var statBar = Window.FindByClass(Editor.handle, "msctls_statusbar32");
+alert(statBar.GetWindowText());
+statBar.SetWindowText("my text");
+alert(statBar.GetWindowText());
+```

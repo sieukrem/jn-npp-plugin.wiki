@@ -3,8 +3,7 @@ Some times it is better one time to see than thousand times to read or hear abou
 
 
 # Details #
-Today I know only two possibilities to debug scripts runing in Notepad++.
-  * [Windows Script Debugger](http://www.microsoft.com/de-de/download/details.aspx?id=1757) (simple)
+Today I know only one possibility to debug scripts runing in Notepad++.
   * MS Visual Studio (powerful)
 
 # MS Visual Studio #

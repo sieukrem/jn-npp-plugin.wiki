@@ -135,3 +135,14 @@ alert(statBar.GetWindowText());
 statBar.SetWindowText("my text");
 alert(statBar.GetWindowText());
 ```
+
+# Open a Page in InternetExplorer
+Some times you need to open a web page as a dialog window. 
+
+```javascript
+var ie = new ActiveXObject("InternetExplorer.Application");
+ie.Visible = true;
+ie.AddressBar = false;
+ie.Navigate("http://google.com");
+```
+More information about [InternetExplorer.Application](https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/aa752084(v%3Dvs.85))
